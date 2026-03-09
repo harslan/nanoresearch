@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+findings_*.jsonl
+findings_*.jsonl.bak
+results.png
+.env
